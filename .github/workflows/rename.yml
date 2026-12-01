@@ -1,0 +1,17 @@
+name: Rename file to index
+on:
+  workflow_dispatch:
+jobs:
+  rename:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: Rename HTML file to index.html
+        run: |
+          git mv keep-florida-jolly.html index.html
+          git config user.name "crobertshaffer"
+          git config user.email "crobertshaffer@gmail.com"
+          git commit -m "Rename keep-florida-jolly.html to index.html"
+          git push
