@@ -1,0 +1,499 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="description" content="The Record — the Keep Florida Jolly archive. Every post indexed by date, headline, and tags, searchable by name, place, and subject. By C Robert Shaffer, Ruskin, Florida." />
+    <meta property="og:title" content="The Record — Keep Florida Jolly" />
+    <meta property="og:description" content="The whole record, searchable. Original journalism with receipts. Published and paid for by C. Robert Shaffer." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://keepfloridajolly.com/archive.html" />
+    <meta property="og:image" content="https://keepfloridajolly.com/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="The Record — Keep Florida Jolly" />
+    <meta name="twitter:description" content="The whole record, searchable. Original journalism with receipts. Published and paid for by C. Robert Shaffer." />
+    <meta name="twitter:image" content="https://keepfloridajolly.com/og-image.png" />
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png" />
+    <link rel="icon" type="image/png" sizes="512x512" href="/icon-512.png" />
+    <title>The Record — Archive | Keep Florida Jolly</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Display:wdth,wght@62..100,100..900&family=Noto+Sans:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+    <style>
+      /* Brand: the "Three / White Lead" system (BRAND-STANDARDS, locked Oct 18, 2026).
+         Field #1854A8 · Yellow #FFC72C opens and lands · Hibiscus #F27EA9 is the brand
+         red and prints the kickers · Source tint #D7DEEB · Navy edge #0A2042. */
+      :root {
+        --field: #1854a8;
+        --field-deep: #0a2042;
+        --yellow: #ffc72c;
+        --hibiscus: #f27ea9;
+        --hibiscus-body: #f8aec9;
+        --source: #d7deeb;
+        --white: #ffffff;
+        --line: rgba(215, 222, 235, 0.28);
+        color-scheme: dark;
+      }
+
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      @media (prefers-reduced-motion: reduce) {
+        html { scroll-behavior: auto; }
+      }
+      body {
+        margin: 0;
+        background: var(--field);
+        color: var(--white);
+        font-family: "Noto Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+        font-size: 1.0625rem;
+        line-height: 1.65;
+        -webkit-font-smoothing: antialiased;
+      }
+      img { display: block; max-width: 100%; }
+      a { color: inherit; }
+      :focus-visible { outline: 3px solid var(--yellow); outline-offset: 2px; }
+
+      .wrap { width: min(1120px, 100% - 2.5rem); margin-inline: auto; }
+
+      .frame-top { height: 14px; background: var(--hibiscus); border-bottom: 4px solid var(--yellow); }
+      .frame-bottom { height: 14px; background: var(--hibiscus); }
+
+      /* ---------- Header ---------- */
+      header.site {
+        position: sticky; top: 0; z-index: 50;
+        background: var(--field);
+        border-bottom: 1px solid var(--line);
+      }
+      .bar {
+        display: flex; align-items: center; justify-content: space-between;
+        gap: 0.75rem; min-height: 64px;
+      }
+      .wordmark {
+        display: inline-flex; align-items: center; gap: 0.65rem;
+        text-decoration: none; color: var(--white);
+        font-family: "DejaVu Sans", "Noto Sans", sans-serif; font-weight: 700;
+        font-size: 1.15rem; letter-spacing: 0.04em; text-transform: uppercase;
+        min-height: 48px; white-space: nowrap;
+      }
+      .wordmark .claim { color: var(--yellow); font-size: 0.82rem; letter-spacing: 0.14em; white-space: nowrap; }
+      @media (max-width: 460px) { .wordmark .claim { display: none; } }
+      .wordmark .holly-head { width: 65px; height: 48px; }
+      nav.main { display: flex; align-items: center; gap: 0.15rem; }
+      nav.main a {
+        color: var(--source); text-decoration: none;
+        font-family: "Noto Sans Display", "Arial Narrow", sans-serif; font-stretch: 76%;
+        font-weight: 700; font-size: 0.98rem; letter-spacing: 0.09em; text-transform: uppercase;
+        padding: 0.8rem 0.45rem; min-height: 48px;
+        display: inline-flex; align-items: center;
+      }
+      nav.main a:hover { color: var(--yellow); }
+      nav.main a[aria-current="page"] { color: var(--yellow); }
+      nav.main a.cta {
+        background: var(--yellow); color: var(--field-deep);
+        border-radius: 4px; margin-left: 0.5rem; padding-inline: 1.1rem;
+      }
+      nav.main a.cta:hover { background: var(--white); color: var(--field-deep); }
+      .menu-btn {
+        display: none; background: none; border: 0; cursor: pointer;
+        color: var(--white); padding: 0.6rem; min-width: 48px; min-height: 48px;
+      }
+      @media (max-width: 720px) {
+        .menu-btn { display: inline-flex; align-items: center; justify-content: center; }
+        .wordmark .holly-head { width: 54px; height: 40px; }
+        nav.main {
+          display: none; position: absolute; left: 0; right: 0; top: 100%;
+          background: var(--field); flex-direction: column; align-items: stretch;
+          padding: 0.5rem 1.25rem 1rem;
+        }
+        nav.main.open { display: flex; }
+        nav.main a { padding: 0.9rem 0.25rem; border-top: 1px solid var(--line); }
+        nav.main a.cta { margin: 0.6rem 0 0; justify-content: center; border-top: 0; }
+      }
+
+      /* ---------- Sections ---------- */
+      section.block { padding: clamp(3.2rem, 7vw, 5rem) 0; }
+      .kicker {
+        font-family: "Noto Sans Display", "Arial Narrow", sans-serif; font-stretch: 76%;
+        font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em;
+        color: var(--hibiscus); font-size: clamp(1.35rem, 3.6vw, 2rem); line-height: 1.15; margin: 0;
+      }
+      .kicker .holly { vertical-align: -5px; margin-right: 0.45rem; }
+      .kicker-rule { width: 180px; height: 8px; background: var(--hibiscus); border: 0; margin: 0.7rem 0 0; }
+      h2.head {
+        font-family: "Noto Sans Display", "Arial Narrow", sans-serif; font-stretch: 76%;
+        font-weight: 800; text-transform: uppercase;
+        font-size: clamp(1.9rem, 4.6vw, 2.7rem); line-height: 1.1; margin: 0.9rem 0 0; text-wrap: balance;
+      }
+      .intro { color: var(--source); font-size: 1.15rem; margin: 1.2rem 0 0; max-width: 42em; }
+      .intro strong { color: var(--white); }
+
+      /* ---------- Search ---------- */
+      .search-block { margin-top: 2.4rem; max-width: 880px; }
+      .search-block label {
+        display: block;
+        font-family: "DejaVu Sans", "Noto Sans", sans-serif; font-weight: 700;
+        font-size: 0.85rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--source);
+        margin-bottom: 0.6rem;
+      }
+      .search-block input {
+        width: 100%; min-height: 56px; padding: 0.8rem 1.1rem;
+        background: var(--field-deep); color: var(--white);
+        border: 2px solid var(--line); border-radius: 4px;
+        font-family: "Noto Sans", sans-serif; font-size: 1.15rem;
+      }
+      .search-block input::placeholder { color: var(--source); opacity: 0.75; }
+      .search-block input:focus { border-color: var(--yellow); outline: none; }
+      .count-line {
+        margin: 0.9rem 0 0;
+        font-family: "DejaVu Sans", "Noto Sans", sans-serif; font-weight: 700;
+        letter-spacing: 0.1em; text-transform: uppercase; font-size: 0.9rem; color: var(--source);
+      }
+      .count-line .y { color: var(--yellow); }
+
+      /* ---------- The index ---------- */
+      ul.index { list-style: none; margin: 2.6rem 0 0; padding: 0; max-width: 880px; }
+      li.entry { padding: 1.35rem 0; border-top: 1px solid var(--line); }
+      li.entry:last-child { border-bottom: 1px solid var(--line); }
+      li.entry[hidden] { display: none; }
+      .entry-date {
+        margin: 0;
+        font-family: "DejaVu Sans", "Noto Sans", sans-serif; font-weight: 700;
+        font-size: 0.85rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--source);
+      }
+      .entry-head {
+        margin: 0.45rem 0 0;
+        font-family: "Noto Sans Display", "Arial Narrow", sans-serif; font-stretch: 76%;
+        font-weight: 800; text-transform: uppercase; color: var(--yellow);
+        font-size: clamp(1.35rem, 3.4vw, 1.9rem); line-height: 1.15; text-wrap: balance;
+      }
+      .entry-head a { text-decoration: none; }
+      .entry-head a:hover { text-decoration: underline; }
+      .entry-tags { margin: 0.55rem 0 0; font-size: 0.92rem; color: var(--source); letter-spacing: 0.03em; }
+      .no-results {
+        display: none; margin: 2.6rem 0 0; max-width: 880px;
+        padding: 1.35rem 0; border-top: 1px solid var(--line);
+        color: var(--source); font-size: 1.1rem;
+      }
+      .no-results.show { display: block; }
+      .filing-note {
+        margin-top: 3rem; padding-top: 1.6rem; border-top: 1px solid var(--line);
+        max-width: 880px; color: var(--source); font-size: 1.02rem;
+      }
+      .filing-note strong { color: var(--white); }
+
+      /* ---------- Footer ---------- */
+      footer.site { background: var(--field); border-top: 1px solid var(--line); color: var(--source); }
+      .foot-inner { padding: 2.6rem 0 2.2rem; display: grid; gap: 1.4rem; }
+      .disclaimer {
+        border: 1px solid rgba(215, 222, 235, 0.45); padding: 1rem 1.2rem; text-align: center;
+        font-family: "Noto Sans Display", "Arial Narrow", sans-serif; font-stretch: 76%;
+        font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase;
+        color: var(--white); font-size: 1rem;
+      }
+      .foot-meta { display: flex; flex-wrap: wrap; gap: 0.5rem 2rem; justify-content: space-between; font-size: 0.9rem; }
+      .foot-meta a { color: var(--yellow); text-decoration: none; }
+      .foot-meta a:hover { text-decoration: underline; }
+      .holly { flex: 0 0 auto; }
+    </style>
+  </head>
+  <body>
+    <div class="frame-top" aria-hidden="true"></div>
+    <header class="site">
+      <div class="wrap bar">
+        <a class="wordmark" href="index.html" aria-label="C Robert Shaffer — I bring receipts, home">
+          C Robert Shaffer<svg class="holly holly-head" width="65" height="48" viewBox="0 0 54 40" aria-hidden="true" focusable="false"><path d="M27 20 C20 8 10 4 3 6 C8 10 9 14 7 18 C12 18 15 20 17 24 C20 21 24 20 27 20 Z" fill="#2f7d3b" stroke="#2f7d3b" stroke-width="2.6" stroke-linejoin="round"/><path d="M27 20 C34 8 44 4 51 6 C46 10 45 14 47 18 C42 18 39 20 37 24 C34 21 30 20 27 20 Z" fill="#256b31" stroke="#256b31" stroke-width="2.6" stroke-linejoin="round"/><path d="M27 22 C24 30 18 34 12 35 C16 32 17 29 16 26 C20 27 23 26 25 24 Z" fill="#2f7d3b" stroke="#2f7d3b" stroke-width="2.6" stroke-linejoin="round" opacity=".85"/><circle cx="27" cy="25.5" r="6.4" fill="#c8102e"/><circle cx="19.5" cy="31" r="5.6" fill="#d92344"/><circle cx="34.5" cy="31" r="5.6" fill="#b30d28"/><circle cx="25" cy="23.6" r="1.9" fill="#f6c9d2"/><circle cx="17.9" cy="29.2" r="1.5" fill="#f6c9d2"/><circle cx="32.9" cy="29.2" r="1.5" fill="#f6c9d2"/></svg> <span class="claim">I bring receipts.</span>
+        </a>
+        <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav" aria-label="Open menu">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+            <path d="M3 6h18M3 12h18M3 18h18"/>
+          </svg>
+        </button>
+        <nav class="main" id="mainNav" aria-label="Main">
+          <a href="index.html">Home</a>
+          <a href="index.html#latest">The Latest</a>
+          <a href="index.html#about">About</a>
+          <a href="archive.html" aria-current="page">The Record</a>
+          <a href="index.html#standard">The Standard</a>
+          <a class="cta" href="index.html#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="block">
+        <div class="wrap">
+          <p class="kicker"><svg class="holly holly-head" width="65" height="48" viewBox="0 0 54 40" aria-hidden="true" focusable="false"><path d="M27 20 C20 8 10 4 3 6 C8 10 9 14 7 18 C12 18 15 20 17 24 C20 21 24 20 27 20 Z" fill="#2f7d3b" stroke="#2f7d3b" stroke-width="2.6" stroke-linejoin="round"/><path d="M27 20 C34 8 44 4 51 6 C46 10 45 14 47 18 C42 18 39 20 37 24 C34 21 30 20 27 20 Z" fill="#256b31" stroke="#256b31" stroke-width="2.6" stroke-linejoin="round"/><path d="M27 22 C24 30 18 34 12 35 C16 32 17 29 16 26 C20 27 23 26 25 24 Z" fill="#2f7d3b" stroke="#2f7d3b" stroke-width="2.6" stroke-linejoin="round" opacity=".85"/><circle cx="27" cy="25.5" r="6.4" fill="#c8102e"/><circle cx="19.5" cy="31" r="5.6" fill="#d92344"/><circle cx="34.5" cy="31" r="5.6" fill="#b30d28"/><circle cx="25" cy="23.6" r="1.9" fill="#f6c9d2"/><circle cx="17.9" cy="29.2" r="1.5" fill="#f6c9d2"/><circle cx="32.9" cy="29.2" r="1.5" fill="#f6c9d2"/></svg>The Archive</p>
+          <hr class="kicker-rule" />
+          <h2 class="head">The Record</h2>
+          <p class="intro">Every entry ran on Facebook first, filed here under the date it ran. <strong>Search by name, by place, by subject</strong> — a city, a committee, a number — and pull the receipt up yourself. Every entry links to the original Facebook post, where the conversation lives: comments stay on Facebook, at the originals.</p>
+          <p class="intro">Filing opened with the run from November 23, 2026 forward. Older pieces, back to election night, join the index under their original dates as their links are verified.</p>
+
+          <div class="search-block">
+            <label for="recordSearch">Search the record</label>
+            <input type="search" id="recordSearch" name="q" placeholder="Search a name, a place, a subject…" autocomplete="off" />
+            <p class="count-line" id="countLine">Showing <span class="y">38</span> of 38 entries</p>
+          </div>
+
+          <ul class="index" id="indexList">
+          <li class="entry" data-search="136,743 loggerhead nests. a new florida record feel-good sea turtles loggerhead fwc florida wildlife december 2, 2026 2026-12-02">
+            <p class="entry-date"><time datetime="2026-12-02">December 2, 2026</time></p>
+            <h3 class="entry-head"><a href="https://www.facebook.com/crobertshaffer/posts/pfbid02Hbuqr255Dwo6GvN1Y37NcXpEAhQnGsRPPPRryMEUVmWf2H35YfFtXCduHsNZYU38l" target="_blank" rel="noopener">136,743 LOGGERHEAD NESTS. A NEW FLORIDA RECORD</a></h3>
+            <p class="entry-tags">Feel-good · Sea turtles · Loggerhead · FWC · Florida wildlife</p>
+          </li>
+          <li class="entry" data-search="crist watch — entry 1: the schorsch money crist watch charlie crist peter schorsch michelle schorsch st. petersburg pinellas county st. pete shines campaign finance december 1, 2026 2026-12-01">
+            <p class="entry-date"><time datetime="2026-12-01">December 1, 2026</time></p>
+            <h3 class="entry-head"><a href="https://www.facebook.com/crobertshaffer/posts/pfbid02b1Lhg3SrJjQbTbKs7zGZqRsQspkaCBYYy8jHnKavoaQWyKQwNU18eUM9pJinUCDkl" target="_blank" rel="noopener">CRIST WATCH — ENTRY 1: THE SCHORSCH MONEY</a></h3>
+            <p class="entry-tags">Crist Watch · Charlie Crist · Peter Schorsch · Michelle Schorsch · St. Petersburg · Pinellas County · St. Pete Shines · Campaign finance</p>
+          </li>
+          <li class="entry" data-search="2 fire engines eliminated amendment 3 naples collier county greater naples fire rescue district fire rescue december 1, 2026 2026-12-01">
+            <p class="entry-date"><time datetime="2026-12-01">December 1, 2026</time></p>
+            <h3 class="entry-head"><a href="https://www.facebook.com/crobertshaffer/posts/pfbid029Qjmpyaa3mdB1nDrdR2j7APPgJCfUY4AB9Qxif42s2KZyCnfnKXviqDqyZobxVJKl" target="_blank" rel="noopener">2 FIRE ENGINES ELIMINATED</a></h3>
+            <p class="entry-tags">Amendment 3 · Naples · Collier County · Greater Naples Fire Rescue District · Fire rescue</p>
+          </li>
+          <li class="entry" data-search="27 lawsuits. 1 beaver. buc-ee&#x27;s makes the boycott list buc-ee&#x27;s boycott list trademark lawsuits december 1, 2026 2026-12-01">
+            <p class="entry-date"><time datetime="2026-12-01">December 1, 2026</time></p>
+            <h3 class="entry-head"><a href="https://www.facebook.com/crobertshaffer/posts/pfbid0Bu1HyvV1rbQ7JVjuyhdM3sUbCHcdX8fWRyx8bZXqLBKk9RPThDwyAYUTkEE7BxYul" target="_blank" rel="noopener">27 LAWSUITS. 1 BEAVER. BUC-EE&#x27;S MAKES THE BOYCOTT LIST</a></h3>
+            <p class="entry-tags">Buc-ee&#x27;s · Boycott list · Trademark lawsuits</p>
+          </li>
+          <li class="entry" data-search="the tax cut starts january 1. the rules wait until march amendment 3 byron donalds florida legislature special session december 1, 2026 2026-12-01">
+            <p class="entry-date"><time datetime="2026-12-01">December 1, 2026</time></p>
+            <h3 class="entry-head"><a href="https://www.facebook.com/crobertshaffer/posts/pfbid02QftMTbhvV8vEaYSHJ8X52Xd24sXNQC9Gay2vh4c72C41NgYKVyk1G1oV44Ms6Mitl" target="_blank" rel="noopener">THE TAX CUT STARTS JANUARY 1. THE RULES WAIT UNTIL MARCH</a></h3>
+            <p class="entry-tags">Amendment 3 · Byron Donalds · Florida Legislature · Special session</p>
+          </li>
+          <li class="entry" data-search="senate democrats pick their leader today secret ballot senate democrats chuck schumer leadership election december 1, 2026 2026-12-01">
+            <p class="entry-date"><time datetime="2026-12-01">December 1, 2026</time></p>
+            <h3 class="entry-head"><a href="https://www.facebook.com/crobertshaffer/posts/pfbid028cymsHz6uJEBWQZTPDa8kjFnj46wDFws5TMJRkxGVEWaGoLcSWGVGHTzrpHWroijl" target="_blank" rel="noopener">SENATE DEMOCRATS PICK THEIR LEADER TODAY</a></h3>
+            <p class="entry-tags">Secret ballot · Senate Democrats · Chuck Schumer · Leadership election</p>
+          </li>
+          <li class="entry" data-search="safety harbor&#x27;s cuts came first. the loss is not until 2028 amendment 3 safety harbor pinellas county mattie williams center december 1, 2026 2026-12-01">
+            <p class="entry-date"><time datetime="2026-12-01">December 1, 2026</time></p>
+            <h3 class="entry-head"><a href="https://www.facebook.com/crobertshaffer/posts/pfbid02AwXU3kBLpGJWJSc6HF6BaH65Zj9WUrCgFrCTJs7TDFUydPmdMF6c4Sti1xCcW7ezl" target="_blank" rel="noopener">SAFETY HARBOR&#x27;S CUTS CAME FIRST. THE LOSS IS NOT UNTIL 2028</a></h3>
+            <p class="entry-tags">Amendment 3 · Safety Harbor · Pinellas County · Mattie Williams Center</p>
+          </li>
+          <li class="entry" data-search="i know you don&#x27;t see dirt. yamiche alcindor white house nbc news press corps faa ground stop november 30, 2026 2026-11-30">
+            <p class="entry-date"><time datetime="2026-11-30">November 30, 2026</time></p>
+            <h3 class="entry-head"><a href="https://www.facebook.com/crobertshaffer/posts/pfbid026pgaRGw8dTcPdrx75fGYoJn8pbhtipYvgwRHUxHoQuqjaDJZUVBv1i9wKAUpho27l" target="_blank" rel="noopener">I KNOW YOU DON&#x27;T SEE DIRT.</a></h3>
+            <p class="entry-tags">Yamiche Alcindor · White House · NBC News · Press corps · FAA ground stop</p>
+          </li>
+          <li class="entry" data-search="a $1.29 million patch for a year already over tarpon springs pinellas county amendment 3 city budget november 29, 2026 2026-11-29">
+            <p class="entry-date"><time datetime="2026-11-29">November 29, 2026</time></p>
+            <h3 class="entry-head"><a href="https://www.facebook.com/crobertshaffer/posts/pfbid02Tqo5ERQCBLn7b2EQuwrL4hh3Niv92mPiZpuuaV7N9duxjEo6dqygnTmD6cVqQ8xjl" target="_blank" rel="noopener">A $1.29 MILLION PATCH FOR A YEAR ALREADY OVER</a></h3>
+            <p class="entry-tags">Tarpon Springs · Pinellas County · Amendment 3 · City budget</p>
+          </li>
+          <li class="entry" data-search="$65 million a year gone from tampa tampa hillsborough county amendment 3 city budget november 29, 2026 2026-11-29">
+            <p class="entry-date"><time datetime="2026-11-29">November 29, 2026</time></p>
+            <h3 class="entry-head"><a href="https://www.facebook.com/crobertshaffer/posts/pfbid02KnNkq18nkxvU2tacdofJD6rb7jfbbmCSjsb5d1r9r2gKJwsJE5kDtf2q6d5kPKGCl" target="_blank" rel="noopener">$65 MILLION A YEAR GONE FROM TAMPA</a></h3>
+            <p class="entry-tags">Tampa · Hillsborough County · Amendment 3 · City budget</p>
+          </li>
+          <li class="entry" data-search="that is the price of ice ice joe scarborough morning joe immigration enforcement november 29, 2026 2026-11-29">
+            <p class="entry-date"><time datetime="2026-11-29">November 29, 2026</time></p>
+            <h3 class="entry-head"><a href="https://www.facebook.com/crobertshaffer/posts/pfbid02ijRo1tCqtQsVftu58rhzwMXDHe7SZKe4oZGpz9Lwqt4xbWcmFeNaoNwGV63cBo7nl" target="_blank" rel="noopener">THAT IS THE PRICE OF ICE</a></h3>
+            <p class="entry-tags">ICE · Joe Scarborough · Morning Joe · Immigration enforcement</p>
+          </li>
+          <li class="entry" data-search="one house settled. one house counting leadership scoreboard senate democrats house democrats secret ballot november 29, 2026 2026-11-29">
+            <p class="entry-date"><time datetime="2026-11-29">November 29, 2026</time></p>
+            <h3 class="entry-head"><a href="https://www.facebook.com/crobertshaffer/posts/pfbid0hke6rxHJQZQaRfxxS75t3X7iiLfMAQj6rRdaXYAm9AUAFTJ7LRYjTEvwtUf2zztZl" target="_blank" rel="noopener">ONE HOUSE SETTLED. ONE HOUSE COUNTING</a></h3>
+            <p class="entry-tags">Leadership scoreboard · Senate Democrats · House Democrats · Secret ballot</p>
+          </li>
+          <li class="entry" data-search="1,000 families. every saturday feel-good st. petersburg positive impact st. pete pinellas county food insecurity november 28, 2026 2026-11-28">
+            <p class="entry-date"><time datetime="2026-11-28">November 28, 2026</time></p>
+            <h3 class="entry-head"><a href="https://www.facebook.com/crobertshaffer/posts/pfbid0QNJWZFXy6EJUZbAgHNNiKLDX8dttnQxn3Xr9SwEXTZffARpRAMZtcciroY5cQuJ4l" target="_blank" rel="noopener">1,000 FAMILIES. EVERY SATURDAY</a></h3>
+            <p class="entry-tags">Feel-good · St. Petersburg · Positive Impact St. Pete · Pinellas County · Food insecurity</p>
+          </li>
+          <li class="entry" data-search="city hall moves to end the minority business program st. petersburg mwbe city council december 3 agenda november 28, 2026 2026-11-28">
+            <p class="entry-date"><time datetime="2026-11-28">November 28, 2026</time></p>
+            <h3 class="entry-head"><a href="https://www.facebook.com/crobertshaffer/posts/29987958040788687" target="_blank" rel="noopener">CITY HALL MOVES TO END THE MINORITY BUSINESS PROGRAM</a></h3>
+            <p class="entry-tags">St. Petersburg · MWBE · City Council · December 3 agenda</p>
+          </li>
+          <li class="entry" data-search="she claimed the character. she skipped the storyline anna paulina luna gta 6 congress november 28, 2026 2026-11-28">
+            <p class="entry-date"><time datetime="2026-11-28">November 28, 2026</time></p>
+            <h3 class="entry-head"><a href="https://www.facebook.com/crobertshaffer/posts/pfbid0zJvXZJkJ3FyaJg3ScqUVzYFAswGHc3TABiwjcV4nLjPQhTEgHaCB1nhxNFkgjhDpl" target="_blank" rel="noopener">SHE CLAIMED THE CHARACTER. SHE SKIPPED THE STORYLINE</a></h3>
+            <p class="entry-tags">Anna Paulina Luna · GTA 6 · Congress</p>
+          </li>
+          <li class="entry" data-search="i blocked scott colom from being a federal judge, and you blocked him from being a us senator mississippi scott colom cindy hyde-smith us senate judicial nomination november 28, 2026 2026-11-28">
+            <p class="entry-date"><time datetime="2026-11-28">November 28, 2026</time></p>
+            <h3 class="entry-head"><a href="https://www.facebook.com/crobertshaffer/posts/pfbid0fjTUF2AvazGay3WfmaSD5SnjmN51phr9S47U7oiqxEsEPvPw2gqLoFNcHRsXA1v4l" target="_blank" rel="noopener">I BLOCKED SCOTT COLOM FROM BEING A FEDERAL JUDGE, AND YOU BLOCKED HIM FROM BEING A US SENATOR</a></h3>
+            <p class="entry-tags">Mississippi · Scott Colom · Cindy Hyde-Smith · US Senate · Judicial nomination</p>
+          </li>
+          <li class="entry" data-search="the break went to homeowners. the bill went to the suburbs pasco county amendment 3 property tax revenue estimating conference november 28, 2026 2026-11-28">
+            <p class="entry-date"><time datetime="2026-11-28">November 28, 2026</time></p>
+            <h3 class="entry-head"><a href="https://www.facebook.com/crobertshaffer/posts/pfbid02fwuWQuK4zLycK5nnmhARLyge5otrsb6YtHzwR1sWKZUv1znFBGLuAKbuYDQp4La7l" target="_blank" rel="noopener">THE BREAK WENT TO HOMEOWNERS. THE BILL WENT TO THE SUBURBS</a></h3>
+            <p class="entry-tags">Pasco County · Amendment 3 · Property tax · Revenue Estimating Conference</p>
+          </li>
+          <li class="entry" data-search="thieves took the tent. tampa rebuilt it feel-good tampa holiday tent thanksgiving november 27, 2026 2026-11-27">
+            <p class="entry-date"><time datetime="2026-11-27">November 27, 2026</time></p>
+            <h3 class="entry-head"><a href="https://www.facebook.com/crobertshaffer/posts/pfbid0QHiRcGZERNJqCmiYSv9j8YHj4fHEYRZDapQaF6QAwg42gg3w7DiouvPhzhzvJmuGl" target="_blank" rel="noopener">THIEVES TOOK THE TENT. TAMPA REBUILT IT</a></h3>
+            <p class="entry-tags">Feel-good · Tampa · Holiday Tent · Thanksgiving</p>
+          </li>
+          <li class="entry" data-search="safety harbor — the receipts, entry no. 1 amendment 3 safety harbor pinellas county the receipts series november 27, 2026 2026-11-27">
+            <p class="entry-date"><time datetime="2026-11-27">November 27, 2026</time></p>
+            <h3 class="entry-head"><a href="https://www.facebook.com/crobertshaffer/posts/pfbid0PsubbKfTsimpR56W7nfbEBEtWopLNWhSsRRmY7RxFyHBdYPYGKUeqd8XUBLNhmoel" target="_blank" rel="noopener">SAFETY HARBOR — THE RECEIPTS, ENTRY NO. 1</a></h3>
+            <p class="entry-tags">Amendment 3 · Safety Harbor · Pinellas County · The Receipts series</p>
+          </li>
+          <li class="entry" data-search="a $1.1 million hole in a small city gulfport pinellas county amendment 3 city budget november 27, 2026 2026-11-27">
+            <p class="entry-date"><time datetime="2026-11-27">November 27, 2026</time></p>
+            <h3 class="entry-head"><a href="https://www.facebook.com/crobertshaffer/posts/pfbid02z6uhynpvVDMk5J4Zys6QJ7v6CG5ayknidYQjPd13YQuCQAxahp5whaaqakiD8CeCl" target="_blank" rel="noopener">A $1.1 MILLION HOLE IN A SMALL CITY</a></h3>
+            <p class="entry-tags">Gulfport · Pinellas County · Amendment 3 · City budget</p>
+          </li>
+          <li class="entry" data-search="amendment 3 cuts the everglades district after 55,000 acres restored amendment 3 everglades the receipts series restoration november 27, 2026 2026-11-27">
+            <p class="entry-date"><time datetime="2026-11-27">November 27, 2026</time></p>
+            <h3 class="entry-head"><a href="https://www.facebook.com/crobertshaffer/posts/pfbid02HV9b8N3LF5GufBvzQKjwBupe94cV6xfGiKKyALB1phxqsJqr4hVM8XGWuMJM6Y2l" target="_blank" rel="noopener">AMENDMENT 3 CUTS THE EVERGLADES DISTRICT AFTER 55,000 ACRES RESTORED</a></h3>
+            <p class="entry-tags">Amendment 3 · Everglades · The Receipts series · Restoration</p>
+          </li>
+          <li class="entry" data-search="they took the money. now they ban the fix tallahassee ron desantis special session amendment 3 november 27, 2026 2026-11-27">
+            <p class="entry-date"><time datetime="2026-11-27">November 27, 2026</time></p>
+            <h3 class="entry-head"><a href="https://www.facebook.com/crobertshaffer/posts/pfbid02RLeqk8oK2465pg3fjnAn2rCv8uN7KAG2ZFsDVcgJQoLFK5dTYb2W3TQGzAc71UTMl" target="_blank" rel="noopener">THEY TOOK THE MONEY. NOW THEY BAN THE FIX</a></h3>
+            <p class="entry-tags">Tallahassee · Ron DeSantis · Special session · Amendment 3</p>
+          </li>
+          <li class="entry" data-search="happy thanksgiving — from our table to yours feel-good thanksgiving november 26, 2026 2026-11-26">
+            <p class="entry-date"><time datetime="2026-11-26">November 26, 2026</time></p>
+            <h3 class="entry-head"><a href="https://www.facebook.com/crobertshaffer/posts/pfbid0niBsBAfHmNR1engxCctTtcZvW2H5sn4qw9qbvny4Be2yDWvUF8ayP26UP8Cvh5avl" target="_blank" rel="noopener">HAPPY THANKSGIVING — FROM OUR TABLE TO YOURS</a></h3>
+            <p class="entry-tags">Feel-good · Thanksgiving</p>
+          </li>
+          <li class="entry" data-search="the parade goes dark. the fire fee arrives seminole pinellas county amendment 3 fire fee november 26, 2026 2026-11-26">
+            <p class="entry-date"><time datetime="2026-11-26">November 26, 2026</time></p>
+            <h3 class="entry-head"><a href="https://www.facebook.com/crobertshaffer/posts/pfbid0nkGEtFe7FADnGCmEBpYu8KEBxbDr99kSioKvFjryq7aXa5rVSwFosED9Z1eeKFael" target="_blank" rel="noopener">THE PARADE GOES DARK. THE FIRE FEE ARRIVES</a></h3>
+            <p class="entry-tags">Seminole · Pinellas County · Amendment 3 · Fire fee</p>
+          </li>
+          <li class="entry" data-search="9 ambulances on the table leon county tallahassee amendment 3 ambulances ems november 26, 2026 2026-11-26">
+            <p class="entry-date"><time datetime="2026-11-26">November 26, 2026</time></p>
+            <h3 class="entry-head"><a href="https://www.facebook.com/crobertshaffer/posts/pfbid033KYnKgPZPhfjTnUtku2myiw33cpe2WM7U35gDaKnyn8vwFXJVextPjc9qQANa1ATl" target="_blank" rel="noopener">9 AMBULANCES ON THE TABLE</a></h3>
+            <p class="entry-tags">Leon County · Tallahassee · Amendment 3 · Ambulances · EMS</p>
+          </li>
+          <li class="entry" data-search="the cuts started before the law did amendment 3 florida cities pre-cuts november 26, 2026 2026-11-26">
+            <p class="entry-date"><time datetime="2026-11-26">November 26, 2026</time></p>
+            <h3 class="entry-head"><a href="https://www.facebook.com/crobertshaffer/posts/pfbid02v8oXYJKajWj8kUSJfjzfaZjZWTu8uPomT7TRZriuy73yjooac3WSPhN1fEcfX49Kl" target="_blank" rel="noopener">THE CUTS STARTED BEFORE THE LAW DID</a></h3>
+            <p class="entry-tags">Amendment 3 · Florida cities · Pre-cuts</p>
+          </li>
+          <li class="entry" data-search="500 tampa families eat this thursday feel-good tampa thanksgiving titus november 25, 2026 2026-11-25">
+            <p class="entry-date"><time datetime="2026-11-25">November 25, 2026</time></p>
+            <h3 class="entry-head"><a href="https://www.facebook.com/crobertshaffer/posts/pfbid03259AeqinCxEeR5cuKQmXJbDwersQpJHPmzpWirAMrJena7XMGTGN4jsobh6RvHkUl" target="_blank" rel="noopener">500 TAMPA FAMILIES EAT THIS THURSDAY</a></h3>
+            <p class="entry-tags">Feel-good · Tampa · Thanksgiving · Titus</p>
+          </li>
+          <li class="entry" data-search="citrus county said no. the developer went home citrus county data center county commission november 25, 2026 2026-11-25">
+            <p class="entry-date"><time datetime="2026-11-25">November 25, 2026</time></p>
+            <h3 class="entry-head"><a href="https://www.facebook.com/crobertshaffer/posts/pfbid02jMTxAb4y413dvmdvxF6z5ghWyMETpyjYXLzvj1X9UeYwUvEGSWXahPQvvLcoTQL6l" target="_blank" rel="noopener">CITRUS COUNTY SAID NO. THE DEVELOPER WENT HOME</a></h3>
+            <p class="entry-tags">Citrus County · Data center · County commission</p>
+          </li>
+          <li class="entry" data-search="13 new senators. 2 have said it out loud secret ballot senate freshmen chuck schumer leadership election november 25, 2026 2026-11-25">
+            <p class="entry-date"><time datetime="2026-11-25">November 25, 2026</time></p>
+            <h3 class="entry-head"><a href="https://www.facebook.com/crobertshaffer/posts/pfbid0SRzgNSAZE1ffpUkxDsi9SBM94w9hajJUiHoUz3Bh6rr9J9SVQtVpV2pEgSk7e3Tvl" target="_blank" rel="noopener">13 NEW SENATORS. 2 HAVE SAID IT OUT LOUD</a></h3>
+            <p class="entry-tags">Secret ballot · Senate freshmen · Chuck Schumer · Leadership election</p>
+          </li>
+          <li class="entry" data-search="bingo turns four. jackpot turns two feel-good bingo jackpot dogs birthday november 24, 2026 2026-11-24">
+            <p class="entry-date"><time datetime="2026-11-24">November 24, 2026</time></p>
+            <h3 class="entry-head"><a href="https://www.facebook.com/crobertshaffer/posts/pfbid02XeqGYjsEV2fqdu1nXuxqRX7EmfwFLaf4DiUdfL4j33kQS4mBYKCJMxN7XcJsATEhl" target="_blank" rel="noopener">BINGO TURNS FOUR. JACKPOT TURNS TWO</a></h3>
+            <p class="entry-tags">Feel-good · Bingo · Jackpot · Dogs · Birthday</p>
+          </li>
+          <li class="entry" data-search="$650,000 for pressure washing. services on the table st. petersburg amendment 3 city spending downtown november 24, 2026 2026-11-24">
+            <p class="entry-date"><time datetime="2026-11-24">November 24, 2026</time></p>
+            <h3 class="entry-head"><a href="https://www.facebook.com/crobertshaffer/posts/pfbid02riFuJ9J1Sai8M5n5ajAdn7nXQdkRLHUE7xhq1Kq4pi52U2f8xNCbn7SBMiqB9JJYl" target="_blank" rel="noopener">$650,000 FOR PRESSURE WASHING. SERVICES ON THE TABLE</a></h3>
+            <p class="entry-tags">St. Petersburg · Amendment 3 · City spending · Downtown</p>
+          </li>
+          <li class="entry" data-search="every desk empties january 4. not one name named byron donalds transition florida agencies resignations november 24, 2026 2026-11-24">
+            <p class="entry-date"><time datetime="2026-11-24">November 24, 2026</time></p>
+            <h3 class="entry-head"><a href="https://www.facebook.com/crobertshaffer/posts/pfbid0c5NMfGH6VabEN67AqWaHyMhj2knoFAR23vYTcxMDr1kDK5SfxF7pzbjZy233WRuDl" target="_blank" rel="noopener">EVERY DESK EMPTIES JANUARY 4. NOT ONE NAME NAMED</a></h3>
+            <p class="entry-tags">Byron Donalds · Transition · Florida agencies · Resignations</p>
+          </li>
+          <li class="entry" data-search="the cut is self-executing. the help is not amendment 3 implementation florida legislature november 24, 2026 2026-11-24">
+            <p class="entry-date"><time datetime="2026-11-24">November 24, 2026</time></p>
+            <h3 class="entry-head"><a href="https://www.facebook.com/crobertshaffer/posts/pfbid0KWKWyncNqwbPBqQDSXAJzMsvp1WhBAcBh6KoFFvPi7bXGXVejdAQJhNKJ6BYyLUEl" target="_blank" rel="noopener">THE CUT IS SELF-EXECUTING. THE HELP IS NOT</a></h3>
+            <p class="entry-tags">Amendment 3 · Implementation · Florida Legislature</p>
+          </li>
+          <li class="entry" data-search="they drew the map. it elected her tennessee tn-04 redistricting congress november 24, 2026 2026-11-24">
+            <p class="entry-date"><time datetime="2026-11-24">November 24, 2026</time></p>
+            <h3 class="entry-head"><a href="https://www.facebook.com/crobertshaffer/posts/pfbid0hQm79RScZp9hiRwSfezTRYRLqm3ZrNzMJ1DFG5vg3LB6UsKxywDGnFvN6Ht6Xynal" target="_blank" rel="noopener">THEY DREW THE MAP. IT ELECTED HER</a></h3>
+            <p class="entry-tags">Tennessee · TN-04 · Redistricting · Congress</p>
+          </li>
+          <li class="entry" data-search="dragged off the jet bridge sea-tac airport immigration enforcement washington november 23, 2026 2026-11-23">
+            <p class="entry-date"><time datetime="2026-11-23">November 23, 2026</time></p>
+            <h3 class="entry-head"><a href="https://www.facebook.com/crobertshaffer/posts/pfbid0LAKmKqykEjfGowCLuYzHX1wgCMSTmf5dLP4VLoSBp3gNeNqCCdq3j41ydf15efPol" target="_blank" rel="noopener">DRAGGED OFF THE JET BRIDGE</a></h3>
+            <p class="entry-tags">Sea-Tac Airport · Immigration enforcement · Washington</p>
+          </li>
+          <li class="entry" data-search="16 said schumer out loud. 34 are still hiding secret ballot senate democrats chuck schumer silent count november 23, 2026 2026-11-23">
+            <p class="entry-date"><time datetime="2026-11-23">November 23, 2026</time></p>
+            <h3 class="entry-head"><a href="https://www.facebook.com/crobertshaffer/posts/pfbid02iqDLFyjCDQTniBPG1iEaJ4W6bG1WQQsFwfh41bdAPnD1PNVwb36dUsEnZJc7UrERl" target="_blank" rel="noopener">16 SAID SCHUMER OUT LOUD. 34 ARE STILL HIDING</a></h3>
+            <p class="entry-tags">Secret ballot · Senate Democrats · Chuck Schumer · Silent count</p>
+          </li>
+          <li class="entry" data-search="it could go off at any moment. lead dust can travel 100 miles middletown, iowa lead azide us army environmental november 23, 2026 2026-11-23">
+            <p class="entry-date"><time datetime="2026-11-23">November 23, 2026</time></p>
+            <h3 class="entry-head"><a href="https://www.facebook.com/crobertshaffer/posts/pfbid02vPxNDdG5vNETpT4qcH92iz9cPRHv5cnzM8syeSEwipuPPwjvza3CAbhL3dFmgS7l" target="_blank" rel="noopener">IT COULD GO OFF AT ANY MOMENT. LEAD DUST CAN TRAVEL 100 MILES</a></h3>
+            <p class="entry-tags">Middletown, Iowa · Lead azide · US Army · Environmental</p>
+          </li>
+          <li class="entry" data-search="newsweek: amendment 3 sends florida housing costs soaring amendment 3 newsweek housing costs florida november 23, 2026 2026-11-23">
+            <p class="entry-date"><time datetime="2026-11-23">November 23, 2026</time></p>
+            <h3 class="entry-head"><a href="https://www.facebook.com/crobertshaffer/posts/pfbid031uRQ9Zujjs3dYDAoGPKxtBKmxkgpTcMPyXfX4sPiKENkvRXzXgCELkf5hJzDzuSnl" target="_blank" rel="noopener">NEWSWEEK: AMENDMENT 3 SENDS FLORIDA HOUSING COSTS SOARING</a></h3>
+            <p class="entry-tags">Amendment 3 · Newsweek · Housing costs · Florida</p>
+          </li>
+          </ul>
+          <p class="no-results" id="noResults">Nothing in the record matches that search yet. Try a name, a place, or a shorter word.</p>
+
+          <p class="filing-note"><strong>Election night, November 3, 2026:</strong> the live calls get one index line each — date, call, link — as each link is verified against the record. A line in the record, same as everything else: no feed, no replay wall.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site">
+      <div class="wrap foot-inner">
+        <div class="disclaimer">Paid for by Robert Shaffer</div>
+        <div class="foot-meta">
+          <span>An independent publication of Robert Shaffer. Not authorized by any candidate or candidate&rsquo;s committee.</span>
+        </div>
+        <div class="foot-meta">
+          <span>&copy; 2026 Robert Shaffer</span>
+          <a href="mailto:robert@keepfloridajolly.com">robert@keepfloridajolly.com</a>
+          <span>keepfloridajolly.com</span>
+        </div>
+      </div>
+    </footer>
+    <div class="frame-bottom" aria-hidden="true"></div>
+
+    <script>
+      (function () {
+        var btn = document.getElementById('menuBtn');
+        var nav = document.getElementById('mainNav');
+        btn.addEventListener('click', function () {
+          var open = nav.classList.toggle('open');
+          btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+          btn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+        });
+        nav.addEventListener('click', function (e) {
+          if (e.target.closest('a')) {
+            nav.classList.remove('open');
+            btn.setAttribute('aria-expanded', 'false');
+            btn.setAttribute('aria-label', 'Open menu');
+          }
+        });
+      })();
+    </script>
+    <script>
+      (function () {
+        var input = document.getElementById('recordSearch');
+        var entries = Array.prototype.slice.call(document.querySelectorAll('#indexList .entry'));
+        var countLine = document.getElementById('countLine');
+        var noResults = document.getElementById('noResults');
+        var total = entries.length;
+        function apply() {
+          var terms = input.value.toLowerCase().split(/\s+/).filter(Boolean);
+          var shown = 0;
+          entries.forEach(function (entry) {
+            var hay = entry.getAttribute('data-search') || '';
+            var match = terms.every(function (t) { return hay.indexOf(t) !== -1; });
+            entry.hidden = !match;
+            if (match) { shown += 1; }
+          });
+          countLine.innerHTML = 'Showing <span class="y">' + shown + '</span> of ' + total + ' entries';
+          noResults.classList.toggle('show', shown === 0);
+        }
+        input.addEventListener('input', apply);
+      })();
+    </script>
+  </body>
+</html>
