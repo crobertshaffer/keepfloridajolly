@@ -541,4 +541,10 @@
     <priority>0.6</priority>
   </url>
   <url><loc>https://keepfloridajolly.com/search.html</loc><lastmod>2026-12-08</lastmod></url>
+  <url>
+    <loc>https://keepfloridajolly.com/stories/hatfield-flock.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
 </urlset>
