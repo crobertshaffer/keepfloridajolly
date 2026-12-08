@@ -87,7 +87,7 @@
       .wordmark .claim { color: var(--yellow); font-size: 0.82rem; letter-spacing: 0.14em; white-space: nowrap; }
       @media (max-width: 460px) { .wordmark .claim { display: none; } }
       .wordmark .holly-head { width: 65px; height: 48px; }
-      nav.main { display: flex; align-items: center; gap: 0.15rem; }
+      nav.main { display: flex; align-items: center; gap: 0; flex-wrap: nowrap; flex-shrink: 0; }
       nav.main a {
         color: var(--source); text-decoration: none;
         font-family: "Noto Sans Display", "Arial Narrow", sans-serif; font-stretch: 76%;
@@ -95,7 +95,7 @@
         padding: 0.8rem 0.45rem; min-height: 48px;
         display: inline-flex; align-items: center;
       }
-      nav.main a:hover { color: var(--yellow); }
+      nav.main a + a:not(.cta) { border-left: 1px solid var(--line);} nav.main a { white-space: nowrap; flex-shrink: 0;} nav.main a:hover { color: var(--yellow); text-decoration: underline; text-underline-offset: 0.25em; background: rgba(255, 255, 255, 0.06); }
       nav.main a.cta {
         background: var(--yellow); color: var(--field-deep);
         border-radius: 4px; margin-left: 0.5rem; padding-inline: 1.1rem;
@@ -114,7 +114,7 @@
           padding: 0.5rem 1.25rem 1rem;
         }
         nav.main.open { display: flex; }
-        nav.main a { padding: 0.9rem 0.25rem; border-top: 1px solid var(--line); }
+        nav.main a { padding: 0.9rem 0.25rem; border-top: 1px solid var(--line);} nav.main a + a:not(.cta) { border-left: 0; }
         nav.main a.cta { margin: 0.6rem 0 0; justify-content: center; border-top: 0; }
       }
 
