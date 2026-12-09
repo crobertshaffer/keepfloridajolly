@@ -560,4 +560,10 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
-  <url><loc>https://keepfloridajolly.com/stories/psta-cut-lists.html</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>  <url>    <loc>https://keepfloridajolly.com/stories/man-baby-file-35-reagan-election.html</loc>    <lastmod>2026-12-09</lastmod>    <changefreq>monthly</changefreq>    <priority>0.7</priority>  </url></urlset>
+  <url><loc>https://keepfloridajolly.com/stories/psta-cut-lists.html</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>  <url>    <loc>https://keepfloridajolly.com/stories/man-baby-file-35-reagan-election.html</loc>    <lastmod>2026-12-09</lastmod>    <changefreq>monthly</changefreq>    <priority>0.7</priority>  </url>  <url>
+    <loc>https://keepfloridajolly.com/stories/pinellas-parcels-no-hearing.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+</urlset>
