@@ -598,4 +598,10 @@
     <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-  </url> </urlset>
+  </url>   <url>    
+    <loc>https://keepfloridajolly.com/stories/newsweek-firefighters-martin-county.html</loc>    
+    <lastmod>2026-12-10</lastmod>    
+    <changefreq>monthly</changefreq>    
+    <priority>0.7</priority>  
+  </url>
+</urlset>
