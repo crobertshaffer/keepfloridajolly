@@ -553,30 +553,49 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
-  <url> <loc>https://ibringreceipts.com/stories/fetterman-dean.html</loc> <lastmod>2026-12-08</lastmod> <changefreq>monthly</changefreq> <priority>0.7</priority> </url>   <url> <loc>https://ibringreceipts.com/stories/lomick.html</loc> <lastmod>2026-12-08</lastmod> <changefreq>monthly</changefreq> <priority>0.7</priority> </url>
+  <url> <loc>https://ibringreceipts.com/stories/fetterman-dean.html</loc> <lastmod>2026-12-08</lastmod> <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>   <url> <loc>https://ibringreceipts.com/stories/lomick.html</loc> <lastmod>2026-12-08</lastmod> <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
   <url>
     <loc>https://ibringreceipts.com/stories/clearwater-sports.html</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
-  <url><loc>https://ibringreceipts.com/stories/psta-cut-lists.html</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>  <url>    <loc>https://ibringreceipts.com/stories/man-baby-file-35-reagan-election.html</loc>    <lastmod>2026-12-09</lastmod>    <changefreq>monthly</changefreq>    <priority>0.7</priority>  </url>  <url>
+  <url><loc>https://ibringreceipts.com/stories/psta-cut-lists.html</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>  <url>    <loc>https://ibringreceipts.com/stories/man-baby-file-35-reagan-election.html</loc>    <lastmod>2026-12-09</lastmod>    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>  <url>
     <loc>https://ibringreceipts.com/stories/pinellas-parcels-no-hearing.html</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
-  <url>     <loc>https://ibringreceipts.com/stories/central-florida-zoo-flood.html</loc>     <lastmod>2026-12-09</lastmod>     <changefreq>monthly</changefreq>     <priority>0.7</priority>   </url>
+  <url>     <loc>https://ibringreceipts.com/stories/central-florida-zoo-flood.html</loc>     <lastmod>2026-12-09</lastmod>     <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
   <url>
     <loc>https://ibringreceipts.com/stories/hope-florida-grand-jury.html</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
-  <url> <loc>https://ibringreceipts.com/stories/tallahassee-ice-287g.html</loc> <lastmod>2026-12-09</lastmod> <changefreq>monthly</changefreq> <priority>0.7</priority> </url> <url> <loc>https://ibringreceipts.com/stories/manatee-libraries-memorial.html</loc> <lastmod>2026-12-09</lastmod> <changefreq>monthly</changefreq> <priority>0.7</priority> </url> <url> <loc>https://ibringreceipts.com/stories/rene-flowers-gospel.html</loc> <lastmod>2026-12-09</lastmod> <changefreq>monthly</changefreq> <priority>0.7</priority> </url>   <url>
+  <url> <loc>https://ibringreceipts.com/stories/tallahassee-ice-287g.html</loc> <lastmod>2026-12-09</lastmod> <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url> <url> <loc>https://ibringreceipts.com/stories/manatee-libraries-memorial.html</loc> <lastmod>2026-12-09</lastmod> <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url> <url> <loc>https://ibringreceipts.com/stories/rene-flowers-gospel.html</loc> <lastmod>2026-12-09</lastmod> <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>   <url>
     <loc>https://keepfloridajolly.com/stories/rise-and-shine-loxahatchee-slough.html</loc>
     <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
-</urlset>
+  <url>
+    <loc>https://keepfloridajolly.com/stories/man-baby-file-36-huang-babe-ruth.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url> </urlset>
